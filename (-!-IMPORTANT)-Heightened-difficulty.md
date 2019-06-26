@@ -1,4 +1,4 @@
-The "heightened difficulty" in this program is based upon the logic in which it looks for all the position of the opponent's marks and gives an appropriate position to mark (only after it determines that there is no chance for to win in this move). This makes it somewhat less random based but also increases the chances the logic might not be able to place at (or locate) an empty position.
+The "heightened difficulty" in this program is based upon the logic in which it looks for all the position of the opponent's marks and gives an appropriate(pre-determined) position to mark (only after it determines that there is no chance for to win in this move). This makes it somewhat less random based but also increases the chances when the logic might not be able to place at (or locate) an empty position.
 
 The code for this logic is:
 ```
@@ -30,4 +30,4 @@ Since this logic is somewhat dependent on random(all for to avoid random in the 
 Close (X) the program and restart if this happens.
 If this problem occurs frequently(and makes you frustrated), avoid it altogether by disabling it before starting the game.
 
-A possible fix will be coming soon.
+This issue might get fixed *sometime later*.
